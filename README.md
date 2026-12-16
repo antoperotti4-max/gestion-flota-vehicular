@@ -16,8 +16,6 @@
 
 Entre los primeros semestres de 2025 y 2026, el gasto operativo aumentó un 22,64 % y el kilometraje creció un 18,03 %. Al valorar los kilómetros adicionales al costo por kilómetro de 2025, la mayor distancia recorrida explica el 79,64 % del aumento del gasto. El 20,36 % restante corresponde al encarecimiento de cada kilómetro, que pasó de 800,22 a 831,47 pesos. El combustible fue el rubro que más contribuyó a esa suba, con un aporte de 65,28 pesos por kilómetro, parcialmente compensado por bajas en otros rubros.
 
-El gasto operativo aumentó un 22,64 % y los kilómetros recorridos un 18,03 %. El gasto por kilómetro pasó de 800,22 a 831,47 pesos. El combustible aportó 65,28 pesos por kilómetro al aumento, parcialmente compensados por bajas en otros rubros.
-
 La proporción de kilómetros sin carga pasó del 19,35 % al 22,40 %. La disponibilidad bajó del 90,29 % al 89,12 % y las entregas en plazo pasaron del 87,14 % al 86,61 %. El informe identifica oportunidades de revisión por base y tipo de recorrido y explica qué datos adicionales permitirían investigar las causas.
 
 ## Explorar el tablero
